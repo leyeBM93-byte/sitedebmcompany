@@ -1,0 +1,252 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(MEDIAS/back\ \(3\).jpg);
+}
+.BIENVENUE h1 {
+    font-size: 100px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(248, 248, 249);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-image: url();
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+    background-image: url(MEDIAS/header.jpg);
+    align-items: center;
+    
+}
+.menu2 {
+     display: flex;
+    justify-content: space-around;
+    gap: 100%;
+    background-image: url(MEDIAS/header.jpg); 
+    align-items: center;
+    height: 70px;
+    
+}
+li {
+    background-color: rgb(252, 249, 246);
+    height: auto;
+    border-radius: 10px;
+    color: black;
+    width: 155px;
+}
+.prodnav li {
+    width: auto;
+    font-size: 25px;
+    border-radius: 5px;
+    padding: 4px;
+    
+}
+.prodnav {
+    padding-left: 0;
+    border-radius: 1px;
+    gap: 50px;
+}
+li a {
+text-decoration: none;
+color: black;
+}
+li :hover {
+  
+    color: rgb(6, 79, 129);
+}
+ul {
+    display: flex;
+    gap: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    list-style: none;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+.logo img {
+    width: 200px;
+    height: 100px;
+    border-radius: 15px;
+    padding-top: 5px;
+    border: 5px black;
+}
+.tableau h1 {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+color: rgb(10, 12, 12);
+    
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+   
+}
+.image1 {
+    display: flex;
+    
+    gap: 10px;
+    justify-content: space-around;
+}
+.image1 img {
+    width: 210px;
+    height: 125px;
+    border-radius: 15px;
+    gap: 10px;
+}
+.enfants img {
+    width: 100%;
+    height: 450px;
+}
+
+
+
+.container {
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Carte produit */
+.product {
+    display: block;
+    text-align: center;
+    position: relative;       /* nécessaire pour placer le texte sur l’image */
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background-color: azure;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+}
+
+/* Image du produit */
+.product img {
+    width: 100%;          /* prend toute la largeur du produit */
+    height: 370px;        /* hauteur fixe */
+    object-fit: cover;    /* garde les proportions */
+    display: block;
+    text-align: center;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    
+}
+video {
+    height: 500px;
+    width: 100%;
+     object-fit: cover; 
+}
+
+/* Texte en bas de l’image */
+.info {
+            /* texte au-dessus de l’image */
+    bottom: 0;                        /* positionné en bas */
+    left: 0;
+    width: 100%;                      /* couvre toute la largeur */
+    padding: 10px;
+    background: rgba(229, 238, 241, 0.6); /*  position: absolute;       */   /* bande noire transparente */
+    color: rgb(1, 1, 1);
+    box-sizing: border-box;
+}
+
+/* Titre et prix */
+.info h2 {
+    margin: 0;
+    font-size: 18px;
+    text-align: center;
+    align-items: center;
+}
+
+.info p {
+    margin: 5px 0 0;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    align-items: center;
+}
+.contacts {
+    
+    justify-content: center;
+}
+.mesliens {
+    display: flex;
+background-image: url(MEDIAS/header.jpg);
+    height: auto;
+    justify-content: space-around;
+    color: aliceblue;
+    box-shadow: 10px 10px 15px black;
+    border-radius: 10px;
+}
+.mesliens a {
+    color: aliceblue;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+.container p {
+    font-size: 20px;
+}
+ h1 {
+    text-align: center;
+    font-size: 50px;
+    color: black;
+    text-decoration: underline;
+  
+    border-radius: 10px;
+}
+
+
+
+ .mesliens img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+ }
+.contacts fieldset {
+    background-image: url(MEDIAS/footer.jpg);
+    height: 100px;
+}
+.container1 img {
+    width: 200px;
+    height: 250px;
+    border-radius: 5%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.container1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1%;
+   
+    margin: 20px;
+    border-radius: 15px;
+   
+}
+iframe {
+    width: 100%;
+}
+.BIENVENU h1 {
+    background-image: url(MEDIAS/header.jpg);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(11, 11, 17);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0px 10px 10px  rgb(24, 23, 23);
+    background-color: aliceblue;
+}
+h2 {
+    text-align: center;
+    background-color: aliceblue;
+}

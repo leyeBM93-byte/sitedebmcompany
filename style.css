@@ -1,0 +1,199 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(MEDIAS/header.jpg);
+}
+.BIENVENUE h1 {
+ 
+    font-size: 100px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(11, 11, 17);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.BIENVENUE {
+        margin-top: 110px;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+    background-image: url(MEDIAS/header.jpg);
+    align-items: center;
+    
+     position: fixed;   /* fixe la barre */
+    top: 0;            /* colle en haut */
+    left: 0;
+    width: 100%;     
+}
+li {
+    background-color: rgb(252, 249, 246);
+    height: auto;
+    border-radius: 10px;
+    color: black;
+    width: 155px;
+    
+}
+li a {
+text-decoration: none;
+color: black;
+}
+li :hover {
+  
+    color: rgb(6, 79, 129);
+}
+ul {
+    display: flex;
+    gap: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    list-style: none;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+.logo img {
+    width: 200px;
+    height: 100px;
+    border-radius: 15px;
+    padding-top: 5px;
+    border: 5px black;
+}
+h2 {
+    text-align: center;
+    font-family: cursive;
+    background-color: white;
+}
+.image1 {
+    display: flex;
+    
+    gap: 10px;
+    justify-content: space-around;
+}
+.image1 img {
+    width: 210px;
+    height: 125px;
+    border-radius: 15px;
+    gap: 10px;
+
+
+
+}
+header {
+    background-color: white;
+}
+.maman video {
+margin-left: 120px;
+    height: auto;
+    width: 80%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+.sophie {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+
+}
+.sophie video {
+ width: 23%;
+ height: auto;
+ border-radius: 15px;
+}
+.container img {
+    width: 49%;
+    height: 800px;
+    border-radius: 5%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+   
+    margin: 20px;
+    border-radius: 15px;
+   
+}
+.contacts {
+    
+    justify-content: center;
+}
+.mesliens {
+    display: flex;
+background-image: url(MEDIAS/header.jpg);
+    height: auto;
+    justify-content: space-around;
+    color: aliceblue;
+    box-shadow: 10px 10px 15px black;
+    border-radius: 10px;
+}
+.mesliens a {
+    color: aliceblue;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+.container p {
+    font-size: 20px;
+}
+ h1 {
+    text-align: center;
+    font-size: 50px;
+    color: rgb(253, 251, 251);
+    text-decoration: underline;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+
+ .mesliens img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+ }
+.contacts fieldset {
+    background-image: url(MEDIAS/footer.jpg);
+    height: 100px;
+}
+.container1 img {
+    width: 200px;
+    height: 250px;
+    border-radius: 5%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.container1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1%;
+   
+    margin: 20px;
+    border-radius: 15px;
+   
+}
+iframe {
+    width: 100%;
+}
+.BIENVENU h1 {
+    background-image: url(MEDIAS/header.jpg);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(11, 11, 17);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0px 10px 10px  rgb(24, 23, 23);
+}

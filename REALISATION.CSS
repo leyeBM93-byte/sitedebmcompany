@@ -1,0 +1,212 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(MEDIAS/header.jpg);
+}
+.BIENVENUE h1 {
+    font-size: 100px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(11, 11, 17);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+    background-image: url(MEDIAS/header.jpg);
+    align-items: center;
+    
+}
+li {
+    background-color: rgb(252, 249, 246);
+    height: auto;
+    border-radius: 10px;
+    color: black;
+    width: 155px;
+}
+li a {
+text-decoration: none;
+color: black;
+}
+li :hover {
+  
+    color: rgb(6, 79, 129);
+}
+ul {
+    display: flex;
+    gap: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    list-style: none;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+.logo img {
+    width: 200px;
+    height: 100px;
+    border-radius: 15px;
+    padding-top: 5px;
+    border: 5px black;
+}
+.container img {
+    width: 400px;
+    height: 180px;
+    border-radius: 5%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.container p {
+    color: rgb(249, 245, 245);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+
+     padding-top: 15px;
+    
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-image: url(MEDIAS/back\ \(1\).jpg);
+    margin: 20px;
+    border-radius: 15px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+     text-align: center;
+     padding: 5px;
+     height: auto;
+     height: 181px;
+   
+}
+h2 {
+    text-align: center;
+    background-color: aliceblue;
+    margin-left: 400px;
+    margin-right: 400px;
+    border-radius: 5px;
+}
+.menu2 {
+     display: flex;
+    justify-content: center;
+text-align: center;
+    background-image: url(MEDIAS/header.jpg); 
+    align-items: center;
+    height: 70px;
+    
+}
+.prodnav li {
+    height: auto;
+    width: 285px;
+    font-size: 30px;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0px;
+}
+
+.prodnav {
+    gap: 200px; 
+}
+.h12 {
+    background-color: #ced9e8;
+    text-align: center;
+}
+.sophie {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+
+}
+.sophie video {
+ width: 33%;
+ height: 700px;
+ border-radius: 15px;
+}
+.contacts {
+    
+    justify-content: center;
+}
+.mesliens {
+    display: flex;
+background-image: url(MEDIAS/header.jpg);
+    height: auto;
+    justify-content: space-around;
+    color: aliceblue;
+    box-shadow: 10px 10px 15px black;
+    border-radius: 10px;
+}
+.mesliens a {
+    color: aliceblue;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+.container p {
+    font-size: 20px;
+}
+ h1 {
+    text-align: center;
+    font-size: 50px;
+    color: black;
+    text-decoration: underline;
+  
+    border-radius: 10px;
+}
+
+
+
+ .mesliens img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+ }
+.contacts fieldset {
+    background-image: url(MEDIAS/footer.jpg);
+    height: 100px;
+}
+.container1 img {
+    width: 200px;
+    height: 250px;
+    border-radius: 5%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.container1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1%;
+   
+    margin: 20px;
+    border-radius: 15px;
+   
+}
+iframe {
+    width: 100%;
+}
+.BIENVENU h1 {
+    background-image: url(MEDIAS/header.jpg);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(11, 11, 17);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0px 10px 10px  rgb(24, 23, 23);
+    background-color: aliceblue;
+}
+h2 {
+    text-align: center;
+    background-color: aliceblue;
+}
